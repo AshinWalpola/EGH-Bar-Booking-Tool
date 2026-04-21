@@ -1,0 +1,17 @@
+# Private
+.env.local
+.env
+
+# Next.js
+.next/
+out/
+
+# Dependencies
+node_modules/
+
+# Vercel
+.vercel
+
+# Misc
+.DS_Store
+*.log
